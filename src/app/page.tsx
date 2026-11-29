@@ -9,6 +9,7 @@ import {
   PHONE_HREF,
   WHATSAPP_URL,
 } from "../components/site-chrome";
+import { GoogleReviewList, useGoogleReviews } from "../components/google-reviews";
 
 const SERVICES = [
   {
@@ -76,15 +77,6 @@ const WORKS = [
   { img: "/images/portfolio-deck.jpg", tag: "Carpentry", cat: "Carpentry", title: "Deck & Railing Structural Refurb", text: "Swapped weathered handrails, reinforced support posts, and sealed with deep penetrating stain." },
 ];
 
-const TESTIMONIALS = [
-  {
-    quote: "Alex really helped with my curtain rail. Very nice man and reasonable.",
-    name: "Josepha",
-    area: "Ballsbridge \u2022 Dublin 4",
-    initials: "J",
-  },
-];
-
 const WHY = [
   { title: "Dependable & On-Time", text: "We honor confirmed arrival windows and communicate proactively before we arrive at your door." },
   { title: "Master Quality Work", text: "High-grade fasteners, durable materials, and true carpentry mastery backing every project." },
@@ -121,6 +113,7 @@ function ServiceIcon({ name }: { name: string }) {
 export default function Home() {
   const [filter, setFilter] = useState("All Projects");
   const [sent, setSent] = useState(false);
+  const google = useGoogleReviews();
   const [form, setForm] = useState({ name: "", phone: "", email: "", service: "General Home Repairs", details: "" });
 
   const shownWorks = filter === "All Projects" ? WORKS : WORKS.filter((w) => w.cat === filter);
@@ -311,20 +304,9 @@ export default function Home() {
               <h2>What Our Customers Say in Ballsbridge &amp; Dublin 4</h2>
             </div>
             <div className="testi-summary">
-              <span className="stars">★★★★★</span> <b>4.9 star average from 10 Google reviews</b>
+              <span className="stars">★★★★★</span> <b>{google.rating.toFixed(1)} star average from {google.count} Google reviews</b>
             </div>
-            <div className="testi-grid">
-              {TESTIMONIALS.map((t) => (
-                <article className="testi-card" key={t.name}>
-                  <div className="stars">★★★★★</div>
-                  <blockquote>&ldquo;{t.quote}&rdquo;</blockquote>
-                  <div className="testi-who">
-                    <span className="testi-avatar">{t.initials}</span>
-                    <div><strong>{t.name}</strong><span>{t.area}</span></div>
-                  </div>
-                </article>
-              ))}
-            </div>
+            <GoogleReviewList reviews={google.reviews} variant="testi" limit={3} live={google.live} />
           </div>
         </section>
 

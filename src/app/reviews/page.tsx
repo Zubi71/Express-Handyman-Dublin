@@ -11,16 +11,7 @@ import {
   PHONE_HREF,
   WHATSAPP_URL,
 } from "../../components/site-chrome";
-
-const REVIEWS = [
-  {
-    name: "Josepha",
-    area: "Ballsbridge, Dublin 4",
-    date: "Nov 12, 2026",
-    service: "Curtain Rail Fitting",
-    text: "Alex really helped with my curtain rail. Very nice man and reasonable.",
-  },
-];
+import { GoogleReviewList, useGoogleReviews } from "../../components/google-reviews";
 
 const BACKED = [
   { img: "/images/rev-bookshelves.jpg", title: "Custom White Oak Built-In Library", area: "Ballsbridge, Dublin 4" },
@@ -31,6 +22,7 @@ const BACKED = [
 export default function ReviewsPage() {
   const [sent, setSent] = useState(false);
   const [rating, setRating] = useState(5);
+  const google = useGoogleReviews();
   return (
     <>
       <SiteHeader />
@@ -44,8 +36,8 @@ export default function ReviewsPage() {
         <section className="stats-band">
           <div className="container stats-grid">
             <div className="stat">
-              <span className="stat-num">4.9 / 5.0</span>
-              <span className="stat-label">Google rating · 10 reviews</span>
+              <span className="stat-num">{google.rating.toFixed(1)} / 5.0</span>
+              <span className="stat-label">Google rating · {google.count} reviews</span>
             </div>
             <div className="stat">
               <span className="stat-num">★ ★ ★ ★ ★</span>
@@ -67,24 +59,9 @@ export default function ReviewsPage() {
             <div className="section-head">
               <span className="eyebrow">What Ballsbridge homeowners say</span>
               <h2>Verified client reviews</h2>
-              <p>Sorted by most recent date.</p>
+              <p>Real reviews from Google Maps, most relevant first.</p>
             </div>
-            <div className="review-grid">
-              {REVIEWS.map((r) => (
-                <article key={r.name} className="review-card">
-                  <div className="review-head">
-                    <span className="review-avatar">{r.name.charAt(0)}</span>
-                    <div>
-                      <strong>{r.name}</strong>
-                      <span className="review-area">{r.area} · {r.date}</span>
-                    </div>
-                    <span className="stars">★★★★★</span>
-                  </div>
-                  <span className="work-cat">{r.service}</span>
-                  <p>&ldquo;{r.text}&rdquo;</p>
-                </article>
-              ))}
-            </div>
+            <GoogleReviewList reviews={google.reviews} variant="review" live={google.live} />
           </div>
         </section>
 

@@ -5,6 +5,7 @@ import {
   PageHero,
   CtaBand,
 } from "../../components/site-chrome";
+import { GoogleReviewsSection } from "../../components/google-reviews";
 
 export const metadata = {
   title: "About Us | M&A Handyman Services Dublin — Ballsbridge, Dublin 4",
@@ -54,14 +55,6 @@ const CRAFTS = [
     title: "Drywall & Restoration",
     desc: "Seamless ceiling repairs, acoustic texture removal, flawless Level 5 drywall finishing, and accurate paint-matching across challenging interior spaces.",
     tags: ["Texture Blend", "Ceiling Patches", "Surface Prep"],
-  },
-];
-
-const TESTIMONIALS = [
-  {
-    text: "Alex really helped with my curtain rail. Very nice man and reasonable.",
-    name: "Josepha",
-    area: "Ballsbridge, Dublin 4",
   },
 ];
 
@@ -189,18 +182,7 @@ export default function AboutPage() {
               <span className="eyebrow">What Ballsbridge homeowners say</span>
               <h2>Trusted by our neighbors</h2>
             </div>
-            <div className="testimonials-grid">
-              {TESTIMONIALS.map((t) => (
-                <figure key={t.name} className="testimonial-card">
-                  <span className="stars">★★★★★</span>
-                  <blockquote>&ldquo;{t.text}&rdquo;</blockquote>
-                  <figcaption>
-                    <strong>{t.name}</strong>
-                    <span>{t.area}</span>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+            <GoogleReviewsSection variant="testi" limit={3} />
           </div>
         </section>
 

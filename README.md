@@ -40,7 +40,11 @@ npm run start
 - The quote / estimate / review forms have no backend — submitting opens
   WhatsApp with a pre-filled message to 089 480 2171.
 - Only verified facts are shown: real phone, address and Google rating
-  (4.9 stars, 10 reviews) and the one real review on the site (Josepha,
-  curtain rail fitting). Service photos are stock images; the services
-  listed are generic handyman services until the owner's real list is
-  confirmed.
+  (4.9 stars, 10 reviews) and the 10 real Google Maps reviews (copied
+  verbatim on 2026-11-29, in `src/data/reviews.ts`). The site also has a
+  live-review route (`src/app/api/reviews/route.ts`): with a Google Places
+  API key in `GOOGLE_PLACES_API_KEY` it fetches the live list once a day
+  and merges any new review in automatically (the Places API returns at
+  most 5 reviews per call). Without the key it shows the saved list.
+  Service photos are stock images; the services listed are generic
+  handyman services until the owner's real list is confirmed.

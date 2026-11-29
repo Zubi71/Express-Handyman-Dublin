@@ -248,6 +248,9 @@ section { padding: 72px 0; }
 .owner-reply { background: var(--surface); border-left: 3px solid var(--amber); border-radius: 0 8px 8px 0; padding: 12px 14px; margin-top: 14px; }
 .owner-reply strong { font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; color: var(--navy-2); }
 .owner-reply p { margin: 4px 0 0; font-size: .92rem; }
+.google-link-row { display: flex; align-items: center; gap: 14px; margin-top: 22px; flex-wrap: wrap; }
+.google-link-row a { font-weight: 700; color: var(--navy-2); }
+.live-badge { background: #dcfce7; color: #166534; border-radius: 999px; padding: 4px 12px; font-size: .8rem; font-weight: 700; }
 .star-picker { display: flex; align-items: center; gap: 4px; margin-top: 6px; }
 .star-picker .star { background: none; border: none; font-size: 1.5rem; color: #cbd5e1; cursor: pointer; padding: 0 2px; }
 .star-picker .star.on { color: var(--amber); }

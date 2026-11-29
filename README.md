@@ -1,12 +1,12 @@
-# Express Handyman Dublin — Next.js Site
+# M&A Handyman Services Dublin — Website
 
-Single-page Next.js (App Router) website for Express Handyman Dublin
-Services LLC, a handyman business in Dublin, Ireland, USA.
+6-page Next.js (App Router) website for M&A Handyman Services Dublin,
+a handyman business based in Ballsbridge, Dublin 4, Ireland.
 
-- Phone: 087 122 3254
-- Email: dontthinktwice25@gmail.com
-- Google rating: 5.0 stars, 85 reviews
-- Facebook: https://www.facebook.com/share/1EnuNmgTkU/?mibextid=wwXIfr
+- Phone: 089 480 2171
+- Address: 5 Shrewsbury Park, Ballsbridge, Dublin, D04 P205
+- Google rating: 4.9 stars, 10 reviews
+- Contact: call or WhatsApp (no email on file)
 
 ## Run locally
 
@@ -33,13 +33,14 @@ npm run start
 
 ## Notes
 
-- One page only (`src/app/page.tsx`), all sections on the page.
-- Every section uses the shared `.container` class: `max-width: 1400px`, centered.
-- No external images or web fonts — system font stack + one custom SVG logo
-  (`public/logo.svg`, also used as the favicon) for fast loading.
-- Glassmorphism: sticky glass header, glass hero badge/card and service cards.
-- Fully responsive with a hamburger menu on mobile.
-- The quote form has no backend — submitting opens the visitor's email app
-  with a pre-filled message to dontthinktwice25@gmail.com (mailto).
-- No prices, testimonials, addresses or licences are shown — only the
-  verified facts above.
+- 6 pages: Home, About, Services, Gallery, Reviews, Contact (`src/app/`).
+- Navy `#00162e` + amber `#fea619` scheme; shared `.container` class
+  (`max-width: 1400px`, centered); sticky mobile bar with Contact Us (call)
+  and WhatsApp buttons.
+- The quote / estimate / review forms have no backend — submitting opens
+  WhatsApp with a pre-filled message to 089 480 2171.
+- Only verified facts are shown: real phone, address and Google rating
+  (4.9 stars, 10 reviews) and the one real review on the site (Josepha,
+  curtain rail fitting). Service photos are stock images; the services
+  listed are generic handyman services until the owner's real list is
+  confirmed.

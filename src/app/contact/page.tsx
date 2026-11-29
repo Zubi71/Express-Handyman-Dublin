@@ -11,13 +11,14 @@ import {
 } from "../../components/site-chrome";
 
 const SERVICE_OPTIONS = [
-  "Handyman",
-  "Carpenter",
-  "Electrician",
-  "Plumber",
-  "Painter",
-  "Tiler",
-  "Multiple Tasks",
+  "Architectural Carpentry & Trim",
+  "Drywall Repair & Texture Matching",
+  "Interior / Exterior Painting",
+  "Minor Plumbing & Fixture Upgrades",
+  "Lighting, Ceiling Fans & Electrical",
+  "Doors, Windows & Weatherization",
+  "Deck Repairs & Exterior Maintenance",
+  "Multiple Tasks / Full Punch List",
 ];
 
 const FAQS = [
@@ -27,7 +28,7 @@ const FAQS = [
   },
   {
     q: "How quickly can you start?",
-    a: "Call Julian on 087 122 3254 and we will agree a time that suits you. Weekends and bank holidays are covered by 24-hour emergency call-outs.",
+    a: "Most routine handyman jobs and urgent punch lists can be scheduled within 48 to 72 hours of receiving your estimate approval. For sudden plumbing leaks, storm damage, or urgent security issues, we prioritize rapid dispatch within Ballsbridge, Dublin 4 and nearby areas.",
   },
   {
     q: "What if a project takes longer than anticipated?",
@@ -35,11 +36,11 @@ const FAQS = [
   },
   {
     q: "What areas do you serve?",
-    a: "My service areas are around Dublin — Dublin 2, 4, 6, 14, 16 and 18. I\u2019ll be happy to work outside of Dublin County on a large project. Send your address with the estimate request and I will confirm coverage right away.",
+    a: "We are based in Ballsbridge, Dublin 4 and serve Dublin 4 and the surrounding areas. Send us your address with the estimate request and we will confirm coverage right away.",
   },
   {
     q: "Do you work with property managers or real estate brokers?",
-    a: "Yes — call Julian on 087 122 3254 to discuss scope and scheduling.",
+    a: "Yes — we work regularly with local property managers and real estate brokers on multi-unit and commercial projects. Call the field desk to discuss scope and scheduling.",
   },
 ];
 
@@ -50,7 +51,7 @@ export default function ContactPage() {
       <SiteHeader />
       <main>
         <PageHero
-          eyebrow="Direct Contractor Dispatch • Dublin & Surrounding Areas Service"
+          eyebrow="Direct Dispatch • Ballsbridge, Dublin 4"
           title="Let's Discuss Your Home Repair or Improvement"
           sub="Fast response, transparent rates, uncompromising trade integrity, and no sales fluff. Estimates are 100% free."
         />
@@ -64,8 +65,8 @@ export default function ContactPage() {
                 <div className="form-success">
                   <strong>✓ Estimate Request Received!</strong>
                   <p>
-                    Thank you — your request is on its way to the team. Expect a call or message back soon to confirm
-                    your estimate.
+                    Thank you — WhatsApp should have opened with your request ready to send. Expect a call or message
+                    back soon to confirm your estimate.
                   </p>
                 </div>
               ) : (
@@ -75,9 +76,9 @@ export default function ContactPage() {
                     e.preventDefault();
                     const data = new FormData(e.currentTarget);
                     const body = encodeURIComponent(
-                      `Name: ${data.get("first")} ${data.get("last")}\nPhone: ${data.get("phone")}\nEmail: ${data.get("email")}\nAddress / Neighborhood: ${data.get("address")}\nPreferred contact: ${data.get("contact-method")}\nService: ${data.get("service")}\nTimeline: ${data.get("timeline")}\n\nProject description:\n${data.get("description")}`
+                      `Hi Alex, I'd like a free estimate.\n\nName: ${data.get("first")} ${data.get("last")}\nPhone: ${data.get("phone")}\nEmail: ${data.get("email")}\nAddress / Neighborhood: ${data.get("address")}\nPreferred contact: ${data.get("contact-method")}\nService: ${data.get("service")}\nTimeline: ${data.get("timeline")}\n\nProject description:\n${data.get("description")}`
                     );
-                    window.open(`https://wa.me/353871223254?text=${body}`, "_blank");
+                    window.open(`${WHATSAPP_URL}?text=${body}`, "_blank");
                     setSent(true);
                   }}
                 >
@@ -97,8 +98,8 @@ export default function ContactPage() {
                       <input name="phone" type="tel" required placeholder="Your phone number" />
                     </label>
                     <label>
-                      Email Address *
-                      <input name="email" type="email" required placeholder="you@email.com" />
+                      Email Address
+                      <input name="email" type="email" placeholder="you@email.com (optional)" />
                     </label>
                   </div>
                   <label>
@@ -109,8 +110,8 @@ export default function ContactPage() {
                     Preferred Contact Method
                     <select name="contact-method">
                       <option>Phone Call</option>
+                      <option>WhatsApp</option>
                       <option>SMS / Text Message</option>
-                      <option>Email</option>
                     </select>
                   </label>
                   <label>
@@ -154,29 +155,23 @@ export default function ContactPage() {
                   <span>{PHONE_DISPLAY}</span>
                   <em>Fastest for urgent requests</em>
                 </a>
-                <a className="info-line" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
-                  <strong>WhatsApp Julian</strong>
-                  <span>Chat on WhatsApp</span>
-                  <em>Send photos of your project</em>
+                <a className="info-line" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+                  <strong>WhatsApp</strong>
+                  <span>Message Alex on WhatsApp</span>
+                  <em>Fastest reply — same day</em>
                 </a>
               </div>
               <div className="info-card">
-                <h3>Operating Hours</h3>
+                <h3>When to Reach Us</h3>
                 <p>
-                  <strong>Monday – Friday</strong>
-                  <br />
-                  8:00 AM – 6:00 PM
-                </p>
-                <p>
-                  <strong>Saturday, Sunday &amp; Bank Holidays</strong>
-                  <br />
-                  24h emergency call-outs
+                  Call or WhatsApp anytime — we aim to reply the same day, and urgent repairs get priority.
                 </p>
               </div>
               <div className="info-card">
-                <h3>Dublin & Surrounding Areas Service Area</h3>
+                <h3>Ballsbridge Service Area</h3>
                 <p>
-                  Based in Clondalkin, Dublin 22 — serving Dublin 2, 4, 6, 14, 16 and 18, and happy to work outside Dublin County on a large project.
+                  Based at 5 Shrewsbury Park, Ballsbridge, Dublin, D04 P205 — serving Ballsbridge, Dublin 4 and the
+                  surrounding areas.
                 </p>
               </div>
             </aside>
@@ -214,7 +209,7 @@ export default function ContactPage() {
               </article>
               <article className="card">
                 <h3>Free Estimates</h3>
-                <p>Every estimate is complimentary with no obligation — over the phone, by email, or in person.</p>
+                <p>Every estimate is complimentary with no obligation — over the phone, by WhatsApp, or in person.</p>
               </article>
             </div>
           </div>

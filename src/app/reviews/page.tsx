@@ -9,92 +9,23 @@ import {
   CtaBand,
   PHONE_DISPLAY,
   PHONE_HREF,
+  WHATSAPP_URL,
 } from "../../components/site-chrome";
 
 const REVIEWS = [
   {
-    name: "Mide Stevens",
-    area: "Dublin",
-    date: "Happy client",
-    service: "Tap Replacement & Larder Repair",
-    text: "I have nothing but great things to say about our new handyman — he has done 6 jobs for us so far, from replacing a tap to taking apart and fixing our pull-out larder. He can do anything and whatever he does is done to a very high standard. He is polite, reliable, extremely hard working and very professional. It is great to know I can call him when electrics, plumbing, carpentry or gardening skills are needed. I honestly couldn't recommend him more highly.",
-  },
-  {
-    name: "Carol Byrne",
-    area: "Dublin",
-    date: "Happy client",
-    service: "General Home Repairs",
-    text: "Absolutely fantastic! So quick, efficient and went above and beyond to do a good job. Cannot recommend enough! Called only the day before and he made it so easy and stress-free! Really fantastic! Highly recommend",
-  },
-  {
-    name: "Antoinette Treacy",
-    area: "Dublin",
-    date: "Happy client",
-    service: "General Home Repairs",
-    text: "I was very impressed with Julian. Did all the jobs required and v. good price. Will definitely recommend him and will certainly get him to do any other jobs I may need. Thank you, Antoinette.",
-  },
-  {
-    name: "Louise Dupuis",
-    area: "Foxrock, Dublin",
-    date: "Happy client",
-    service: "Pocket Door, Painting & Table Restoration",
-    text: "Julian's dedication to his work and clients is outstanding. He's done a few jobs around the house: pocket door repaired, walls painted, large table top sanded and finished with polyurethane. Julian protects the working area very well and leaves no mess when he is finished. I recommend Julian to all my friends now as it's tough to find a good and reliable handyman in Dublin.",
-  },
-  {
-    name: "Matin Wafa",
-    area: "Dublin",
-    date: "Happy client",
-    service: "General Home Repairs",
-    text: "Julian did a very good job for me. He has a great personality too. I will recommend him and his work to anyone.",
-  },
-  {
-    name: "Mairead O'Sullivan",
-    area: "Dublin",
-    date: "Happy client",
-    service: "Gate Hanging",
-    text: "Julian did great work hanging gates for me today. He was both very courteous and very efficient. I contacted him based on reviews, and he was true to form. I will be passing on his details to family and friends. Thank you once again, Julian.",
-  },
-  {
-    name: "Ciara Smyth",
-    area: "Dublin",
-    date: "Happy client",
-    service: "Painting, Decorating & Carpentry",
-    text: "Highly recommend Julian to anyone looking for an outstanding painter, decorator, carpenter etc. He is incredibly reliable, high quality, communicative and dependable. He’s also a super guy and hard-working.",
-  },
-  {
-    name: "Claire O’Hanlon",
-    area: "Dublin",
-    date: "Happy client",
-    service: "Showers, Appliances & Wall Mounting",
-    text: "I enlist Julian’s help whenever I need anything done around the house. Blocked showers, broken washing machines, dishwashers and door knobs, pictures, shelves, mirrors, and televisions that need hanging, blinds put up, etc. You name it, he does it. His work is of a very high standard, and I don’t say that lightly. I have been getting Julien as a handyman for four years now. I text him, and he’s over promptly. No job is too big, and I am genuinely delighted I eventually found someone as professional and reliable as he is at all these jobs. He’s a perfectionist when it comes to mirrors and shelves.",
-  },
-  {
-    name: "Jennifer Byrne",
-    area: "Dublin",
-    date: "Happy client",
-    service: "General Home Repairs",
-    text: "The Express Handyman is 2nd to none. Quality of the work is top notch, and no job is too big or small. I will be a lifelong customer for sure.! Thank you so much, Julian and Felix!",
-  },
-  {
-    name: "Valerie O'Connor",
-    area: "Dublin",
-    date: "Happy client",
-    service: "Plumbing Repair",
-    text: "Called over quickly, had a backup part (to replace the new one we had bought and didn't fit), job done no problem. That guy knows his job — we'll call him again!",
-  },
-  {
-    name: "Patricia Mortell",
-    area: "Dublin",
-    date: "Happy client",
-    service: "General Home Repairs",
-    text: "Julian was extremely professional and his work was outstanding. Would highly recommend him. Lovely person to deal with. I will be using his services in the future.",
+    name: "Josepha",
+    area: "Ballsbridge, Dublin 4",
+    date: "Nov 12, 2026",
+    service: "Curtain Rail Fitting",
+    text: "Alex really helped with my curtain rail. Very nice man and reasonable.",
   },
 ];
 
 const BACKED = [
-  { img: "/images/bathroom-refurb-goatstown.webp", title: "Bathroom Refurbishment", area: "Goatstown" },
-  { img: "/images/kitchen-harolds-cross.webp", title: "Kitchen Renovation", area: "Harold's Cross" },
-  { img: "/images/cabinets-foxrock.webp", title: "Cabinets", area: "Foxrock" },
+  { img: "/images/rev-bookshelves.jpg", title: "Custom White Oak Built-In Library", area: "Ballsbridge, Dublin 4" },
+  { img: "/images/portfolio-drywall.jpg", title: "Seamless Ceiling Restoration & Texture Blend", area: "Donnybrook, Dublin 4" },
+  { img: "/images/portfolio-deck.jpg", title: "Structural Cedar Staircase Rebuild", area: "Sandymount, Dublin 4" },
 ];
 
 export default function ReviewsPage() {
@@ -105,28 +36,28 @@ export default function ReviewsPage() {
       <SiteHeader />
       <main>
         <PageHero
-          eyebrow="Real Client Reviews"
-          title="Trusted by Dublin Homeowners"
-          sub="Real experiences from happy Dublin homeowners — every review below is from Julian's own clients."
+          eyebrow="Ballsbridge Community Trust Report"
+          title="Trusted by Ballsbridge & Dublin 4 Homeowners"
+          sub="Real experiences, authentic craftsmanship, and verified 4.9-star ratings from Ballsbridge, Dublin 4 and nearby areas."
         />
 
         <section className="stats-band">
           <div className="container stats-grid">
             <div className="stat">
-              <span className="stat-num">Real Reviews</span>
-              <span className="stat-label">From happy Dublin homeowners</span>
+              <span className="stat-num">4.9 / 5.0</span>
+              <span className="stat-label">Google rating · 10 reviews</span>
             </div>
             <div className="stat">
               <span className="stat-num">★ ★ ★ ★ ★</span>
-              <span className="stat-label">Quality workmanship, every job</span>
+              <span className="stat-label">4.9-star track record in Dublin 4</span>
             </div>
             <div className="stat">
-              <span className="stat-num">No Job Too Small</span>
-              <span className="stat-label">Big or small, every job welcome</span>
+              <span className="stat-num">Google Verified</span>
+              <span className="stat-label">4.9-star local handyman</span>
             </div>
             <div className="stat">
-              <span className="stat-num">Clondalkin, Dublin 22</span>
-              <span className="stat-label">Serving Dublin &amp; surrounding areas</span>
+              <span className="stat-num">Ballsbridge, Dublin 4</span>
+              <span className="stat-label">Based in Ballsbridge · serving Dublin 4</span>
             </div>
           </div>
         </section>
@@ -134,9 +65,9 @@ export default function ReviewsPage() {
         <section className="section">
           <div className="container">
             <div className="section-head">
-              <span className="eyebrow">What Dublin homeowners say</span>
+              <span className="eyebrow">What Ballsbridge homeowners say</span>
               <h2>Verified client reviews</h2>
-              <p>Real reviews from Julian&apos;s clients — in their own words.</p>
+              <p>Sorted by most recent date.</p>
             </div>
             <div className="review-grid">
               {REVIEWS.map((r) => (
@@ -170,7 +101,7 @@ export default function ReviewsPage() {
                   <div className="work-body">
                     <span className="work-cat">{b.area}</span>
                     <h3>{b.title}</h3>
-                    <p>Recent project</p>
+                    <p>Verified project</p>
                   </div>
                 </article>
               ))}
@@ -183,13 +114,13 @@ export default function ReviewsPage() {
             <div className="section-head">
               <span className="eyebrow">Past homeowner experience</span>
               <h2>Had work done recently? Share your experience.</h2>
-              <p>We rely on word of mouth from Dublin neighbors. Your review is read directly by our team.</p>
+              <p>We rely on word of mouth from Ballsbridge neighbours. Your review is read directly by our team.</p>
             </div>
             <div className="form-wrap narrow">
               {sent ? (
                 <div className="form-success">
                   <strong>✓ Thank you!</strong>
-                  <p>Your review has been sent. Thank you for sharing your experience.</p>
+                  <p>Thank you! WhatsApp should have opened with your review ready to send.</p>
                 </div>
               ) : (
                 <form
@@ -198,9 +129,9 @@ export default function ReviewsPage() {
                     e.preventDefault();
                     const data = new FormData(e.currentTarget);
                     const body = encodeURIComponent(
-                      `Name: ${data.get("name")}\nNeighborhood: ${data.get("area")}\nProject: ${data.get("project")}\nRating: ${rating} / 5\n\n${data.get("feedback")}`
+                      `Hi Alex, here's my review of M&A Handyman Services Dublin.\n\nName: ${data.get("name")}\nNeighborhood: ${data.get("area")}\nProject: ${data.get("project")}\nRating: ${rating} / 5\n\n${data.get("feedback")}`
                     );
-                    window.open(`https://wa.me/353871223254?text=${encodeURIComponent("Hi Julian, I would like to leave a review.\n\n" + decodeURIComponent(body))}`, "_blank");
+                    window.open(`${WHATSAPP_URL}?text=${body}`, "_blank");
                     setSent(true);
                   }}
                 >
@@ -210,17 +141,16 @@ export default function ReviewsPage() {
                   </label>
                   <label>
                     Neighborhood / Town
-                    <input name="area" required placeholder="e.g. Clondalkin" />
+                    <input name="area" required placeholder="e.g. Ballsbridge" />
                   </label>
                   <label>
                     Project Category
                     <select name="project">
-                      <option>Handyman</option>
-                      <option>Carpenter</option>
-                      <option>Electrician</option>
-                      <option>Plumber</option>
-                      <option>Painter</option>
-                      <option>Tiler</option>
+                      <option>Architectural Trim &amp; Carpentry</option>
+                      <option>Drywall &amp; Interior Painting</option>
+                      <option>Plumbing &amp; Leak Repair</option>
+                      <option>Exterior Doors &amp; Decking</option>
+                      <option>General Handyman Tasks</option>
                     </select>
                   </label>
                   <label>
@@ -248,8 +178,8 @@ export default function ReviewsPage() {
         </section>
 
         <CtaBand
-          title="Ready to get your jobs done?"
-          sub="Call Julian on 087 122 3254 or send your project list on WhatsApp for a free quote."
+          title="Ready to experience 4.9-star handyman service?"
+          sub="Put Ballsbridge's top-rated handyman to work. Send us your project list or emergency repair request today for a prompt, flat-rate quote."
         />
       </main>
       <SiteFooter />

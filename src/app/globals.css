@@ -1,4 +1,4 @@
-/* Express Handyman Dublin — Stitch design ("Reliable Trade Craft")
+/* M&A Handyman Services Dublin — Stitch design ("Reliable Trade Craft")
    Palette from Stitch DESIGN.md: navy #00162e / #142b45, amber #fea619,
    canvas #f9f9ff. Every section uses .container: max-width 1400px. */
 
@@ -293,25 +293,25 @@ section { padding: 72px 0; }
 .quote-form .form-row label { margin-bottom: 0; }
 @media (max-width: 1024px) { .stats-band .stats-grid { grid-template-columns: repeat(2, 1fr); } }
 
-/* Service areas */
-.areas-grid { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-.area-chip { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-weight: 600; color: var(--navy); }
-
-/* Sticky mobile call bar — Contact Us + WhatsApp */
-.mobile-cta { display: none; }
+/* Sticky mobile CTA bar (Contact Us + WhatsApp) */
+.sticky-cta { display: none; }
 @media (max-width: 767px) {
-  body { padding-bottom: 64px; }
-  .mobile-cta { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; background: #fff; border-top: 1px solid var(--line); padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); gap: 10px; box-shadow: 0 -4px 16px rgba(0, 22, 46, 0.12); }
-  .mobile-cta a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 8px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none; }
-  .mobile-cta .cta-call { background: var(--navy); color: #fff; }
-  .mobile-cta .cta-wa { background: #25d366; color: #fff; }
-}
-
-/* Service area districts */
-.areas-districts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.area-district { text-align: left; }
-.area-district > strong { display: block; margin-bottom: 10px; color: var(--navy); font-size: 1.05rem; }
-.area-district .areas-grid { justify-content: flex-start; }
-@media (max-width: 767px) {
-  .areas-districts { grid-template-columns: 1fr; gap: 16px; }
+  .sticky-cta {
+    display: flex;
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 80;
+    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.18);
+  }
+  .sticky-cta a {
+    flex: 1;
+    text-align: center;
+    padding: 15px 8px calc(15px + env(safe-area-inset-bottom));
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+  }
+  .sticky-cta-call { background: var(--navy); color: #fff; }
+  .sticky-cta-wa { background: #25d366; color: #fff; }
+  body { padding-bottom: 56px; }
 }

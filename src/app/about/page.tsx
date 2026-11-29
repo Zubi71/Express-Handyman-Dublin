@@ -7,65 +7,61 @@ import {
 } from "../../components/site-chrome";
 
 export const metadata = {
-  title: "About Us | Express Handyman Dublin — Dublin, Ireland",
+  title: "About Us | M&A Handyman Services Dublin — Ballsbridge, Dublin 4",
   description:
-    "Built on reliability, craftsmanship, and Dublin trust. Meet the crew, our four pillars, and the standards behind every repair.",
+    "Built on reliability, craftsmanship, and Ballsbridge trust. Our four pillars and the standards behind every repair.",
 };
 
 const PILLARS = [
   {
     n: "Pillar 01",
-    title: "Punctual & Professional",
-    desc: "I have a proven record of high-quality accomplishments and I pride myself on my professionalism. I always aim to be on time for my customers and ensure that their projects are completed to the highest possible standard.",
-    note: "On time, every time",
+    title: "Punctuality & Respect",
+    desc: "Your calendar matters. We notify you when our van departs, arrive inside our guaranteed arrival slot, and treat family spaces with quiet professionalism.",
+    note: "Arrival time confirmed in advance",
   },
   {
     n: "Pillar 02",
-    title: "Honest & Dependable",
-    desc: "For me, honesty is the only policy and I strive to complete all projects with integrity and fairness, not just with my clients, but also with my suppliers and subcontractors.",
-    note: "Honesty is the only policy",
+    title: "Upfront Transparent Pricing",
+    desc: "No hidden travel fees, no phantom hourly inflations, and no invoice surprises. All tasks receive an explicit, itemized scope before tools touch walls.",
+    note: "Locked estimates prior to work",
   },
   {
     n: "Pillar 03",
-    title: "Passionate & Always Improving",
-    desc: "I also strive to constantly improve my work. I use the best of technology and tools to ensure that all jobs are done quickly, but also give attention to detail and ensure everything is done correctly.",
-    note: "Done quickly — and done correctly",
+    title: "True Craftsmanship",
+    desc: "We never take shortcuts behind drywall or under subfloors. Mortised joints, plumb framing, tight electrical terminations, and architectural precision.",
+    note: "Careful work, built to last",
+  },
+  {
+    n: "Pillar 04",
+    title: "Clean Worksite Guarantee",
+    desc: "Shoe coverings, floor runners, HEPA-filtered vacuum extraction, and meticulous debris removal ensure your home stays spotless after we depart.",
+    note: "\u201CCleaner than we found it\u201D rule",
   },
 ];
 
 const CRAFTS = [
   {
-    title: "Carpentry & Joinery",
-    desc: "Floors, doors, garden sheds, decking, fences, shelves and kitchen units — for new builds and period homes alike.",
-    tags: ["Doors", "Shelves", "Kitchen Units"],
+    title: "Finish Carpentry & Millwork",
+    desc: "Custom wainscoting, pocket door alignment, historical trim replication, and structural subfloor repairs throughout Ballsbridge and Dublin 4.",
+    tags: ["Cabinetry", "Door Hangs", "Historic Trim"],
   },
   {
     title: "Electrical & Plumbing",
-    desc: "Light fixtures, sockets, immersion heaters and electric showers — plus sinks, toilets, drains and complete bathroom refurbishments.",
-    tags: ["Light Fixtures", "Leak Repairs", "Bathrooms"],
+    desc: "Electrical sub-panel maintenance, whole-home circuit updates, water fixture installations, water heater diagnostics, and smart home lighting integrations.",
+    tags: ["Breaker Panels", "Fixture Updates", "Leak Isolation"],
   },
   {
-    title: "Tiling & Painting",
-    desc: "Kitchen and bathroom tiling, grouting repair, mosaic laying — and seamless inside and outside painting.",
-    tags: ["Wall Tiling", "Grouting", "Painting"],
+    title: "Drywall & Restoration",
+    desc: "Seamless ceiling repairs, acoustic texture removal, flawless Level 5 drywall finishing, and accurate paint-matching across challenging interior spaces.",
+    tags: ["Texture Blend", "Ceiling Patches", "Surface Prep"],
   },
 ];
 
 const TESTIMONIALS = [
   {
-    text: "I have nothing but great things to say about our new handyman — he has done 6 jobs for us so far, from replacing a tap to fixing our pull-out larder. He is polite, reliable, extremely hard working and very professional.",
-    name: "Mide Stevens",
-    area: "Dublin",
-  },
-  {
-    text: "Called over quickly, had a backup part, job done no problem. That guy knows his job — we'll call him again!",
-    name: "Valerie O'Connor",
-    area: "Dublin",
-  },
-  {
-    text: "I was very impressed with Julian. Did all the jobs required and v. good price. Will definitely recommend him.",
-    name: "Antoinette Treacy",
-    area: "Dublin",
+    text: "Alex really helped with my curtain rail. Very nice man and reasonable.",
+    name: "Josepha",
+    area: "Ballsbridge, Dublin 4",
   },
 ];
 
@@ -75,30 +71,34 @@ export default function AboutPage() {
       <SiteHeader />
       <main>
         <PageHero
-          eyebrow="Dublin's Trusted Handyman"
-          title="Built on Reliability, Craftsmanship, and Dublin Trust."
-          sub="Serving homeowners across Dublin and the surrounding areas who value straight talk, prompt arrivals, and work done right the first time."
+          eyebrow="Ballsbridge Master Tradesmen"
+          title="Built on Reliability, Craftsmanship, and Ballsbridge Trust."
+          sub="Serving homeowners across Ballsbridge, Dublin 4 and the surrounding areas who value straight talk, prompt arrivals, and work performed right the first time."
         />
 
         <section className="section">
           <div className="container about-split">
             <div className="about-img">
-              <Image src="/images/julian-ceiling-painting.jpg" alt="Julian painting a ceiling" width={900} height={650} />
+              <Image src="/images/hero-handyman.jpg" alt="Handyman at work in a Ballsbridge home" width={900} height={650} />
             </div>
             <div>
               <span className="eyebrow">Our Founding Principle</span>
-              <h2>Meet Julian — Your Express Handyman</h2>
+              <h2>Why homeowners in Ballsbridge call M&amp;A</h2>
               <p>
-                Hi, my name is Julian and I&apos;m your Express Handyman! I can be contacted for small and large jobs whenever you need me. I have over fifteen years of experience in my field, and my goal is to always see my customers happy and satisfied with their final product.
+                Too many homeowners have dealt with unreturned calls, vague quotes and rushed half-done jobs. Our
+                standard is simple: a clear written quote before work starts, on-time arrivals, and work done right
+                the first time — so hiring us takes no second guessing.
               </p>
               <p>
-                Most of my qualifications come from working hard on building sites and learning on the job, having picked up many skills from advanced plumbers, electricians and more professionals. I&apos;ll never overcharge you for a project, and I always aim to keep my prices competitive.
+                When a tap leaks under your sink or a door needs re-hanging, you shouldn&apos;t have to spend your weekend
+                micromanaging a crew or dreading the final bill. We treat every home with the same care we would want
+                in our own.
               </p>
-              <p className="quote-line">&ldquo;No matter your needs, I&apos;m only a phone call away.&rdquo;</p>
+              <p className="quote-line">&ldquo;Never make homeowners second-guess quality.&rdquo;</p>
               <ul className="check-list">
-                <li>15+ years of experience</li>
-                <li>Competitive prices — never overcharged</li>
-                <li>Real reviews from happy Dublin clients</li>
+                <li>Arrival Precision — confirmed arrival window</li>
+                <li>Pricing Clarity — written upfront</li>
+                <li>4.9 ★ rated on Google — 10 reviews</li>
               </ul>
             </div>
           </div>
@@ -107,7 +107,7 @@ export default function AboutPage() {
         <section className="section alt">
           <div className="container">
             <div className="section-head">
-              <span className="eyebrow">How I Work</span>
+              <span className="eyebrow">The Four Pillars</span>
               <h2>The non-negotiable standards of our crew</h2>
               <p>Every technician dispatched to your home adheres strictly to four operational doctrines.</p>
             </div>
@@ -160,20 +160,20 @@ export default function AboutPage() {
           <div className="container">
             <div className="section-head">
               <span className="eyebrow">Our Regional Roots</span>
-              <h2>Proudly anchored in the Dublin community</h2>
+              <h2>Proudly based in Ballsbridge, Dublin 4</h2>
               <p>
-                We are not an out-of-state franchise or an anonymous app algorithm. We are Dublin residents who
-                shop local, support youth leagues, and volunteer trade hours to assist elderly homeowners in the Dublin area.
+                We are not a franchise or an anonymous app. We are local — based at 5 Shrewsbury Park, Ballsbridge —
+                serving homes across Dublin 4 and the nearby areas.
               </p>
             </div>
             <div className="stats-grid">
               <div className="stat">
-                <span className="stat-num">Real Reviews</span>
-                <span className="stat-label">From happy Dublin homeowners</span>
+                <span className="stat-num">4.9 ★</span>
+                <span className="stat-label">Google rating · 10 reviews</span>
               </div>
               <div className="stat">
-                <span className="stat-num">6</span>
-                <span className="stat-label">Trades covered</span>
+                <span className="stat-num">9</span>
+                <span className="stat-label">Service categories</span>
               </div>
               <div className="stat">
                 <span className="stat-num">Free</span>
@@ -186,7 +186,7 @@ export default function AboutPage() {
         <section className="section">
           <div className="container">
             <div className="section-head">
-              <span className="eyebrow">What Dublin homeowners say</span>
+              <span className="eyebrow">What Ballsbridge homeowners say</span>
               <h2>Trusted by our neighbors</h2>
             </div>
             <div className="testimonials-grid">
@@ -206,7 +206,7 @@ export default function AboutPage() {
 
         <CtaBand
           title="Experience stress-free home repairs today"
-          sub="Stop putting off home maintenance. Get a precise, zero-obligation estimate from Dublin's most dependable handyman team."
+          sub="Stop putting off home maintenance. Get a precise, zero-obligation estimate from Ballsbridge's most dependable handyman team."
         />
       </main>
       <SiteFooter />

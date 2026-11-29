@@ -3,10 +3,10 @@
 import { useState } from "react";
 import Image from "next/image";
 
-export const PHONE_DISPLAY = "087 122 3254";
-export const WHATSAPP_URL = "https://wa.me/353871223254";
-export const FACEBOOK_URL = "https://www.facebook.com/expresshandymandublin.ie";
-export const PHONE_HREF = "tel:+353871223254";
+export const PHONE_DISPLAY = "089 480 2171";
+export const PHONE_HREF = "tel:+353894802171";
+export const WHATSAPP_URL = "https://wa.me/353894802171";
+export const ADDRESS = "5 Shrewsbury Park, Ballsbridge, Dublin, D04 P205";
 
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -24,7 +24,7 @@ export function SiteHeader() {
       <div className="topbar">
         <div className="container">
           <span>
-            Serving <strong>Dublin</strong> &amp; surrounding areas · 24h emergency call-outs on weekends &amp; bank holidays
+            Serving <strong>Ballsbridge, Dublin 4</strong> &amp; surrounding areas
           </span>
           <span>
             Call or text: <strong>{PHONE_DISPLAY}</strong>
@@ -34,9 +34,9 @@ export function SiteHeader() {
       <header className="site-header">
         <div className="container header-inner">
           <a className="brand" href="/">
-            <Image src="/images/logo-real.png" alt="Express Handyman Dublin logo" width={48} height={48} style={{ background: "#00162e", borderRadius: 12, padding: 4 }} />
+            <Image src="/logo.svg" alt="M&A Handyman Services Dublin logo" width={48} height={48} />
             <span>
-              Express Handyman<small>Dublin</small>
+              M&amp;A Handyman<small>Services Dublin</small>
             </span>
           </a>
           <nav className="main-nav">
@@ -75,13 +75,14 @@ export function SiteFooter() {
         <div className="footer-grid">
           <div className="footer-brand">
             <a className="brand" href="/" style={{ color: "#fff" }}>
-              <Image src="/images/logo-real.png" alt="Express Handyman Dublin logo" width={48} height={48} style={{ background: "#00162e", borderRadius: 12, padding: 4 }} />
+              <Image src="/logo.svg" alt="M&A Handyman Services Dublin logo" width={48} height={48} />
               <span style={{ color: "#fff" }}>
-                Express Handyman<small style={{ color: "#94a3b8" }}>Dublin</small>
+                M&amp;A Handyman<small style={{ color: "#94a3b8" }}>Services Dublin</small>
               </span>
             </a>
             <p>
-              Dublin&apos;s residential repairs, custom carpentry, and prompt maintenance team. No job too small — honest rates and quality workmanship.
+              Ballsbridge&apos;s residential repairs, carpentry, and prompt maintenance team. Honest rates and
+              verified dependability.
             </p>
           </div>
           <div>
@@ -97,33 +98,30 @@ export function SiteFooter() {
           <div>
             <h4>Popular Services</h4>
             <ul>
-              <li>Handyman — Home Upgrades &amp; Odd Jobs</li>
-              <li>Carpentry — Floors, Doors &amp; Kitchen Units</li>
-              <li>Electrician — Lights, Sockets &amp; Showers</li>
-              <li>Plumber — Taps, Toilets &amp; Bathrooms</li>
-              <li>Painter — Inside &amp; Outside Painting</li>
-              <li>Tiler — Kitchens, Bathrooms &amp; Mosaics</li>
+              <li>Drywall Repair &amp; Finishing</li>
+              <li>Architectural Carpentry &amp; Trim</li>
+              <li>Interior &amp; Exterior Painting</li>
+              <li>Plumbing Fixtures &amp; Leaks</li>
+              <li>Electrical Updates &amp; Lighting</li>
+              <li>Doors &amp; Windows</li>
             </ul>
           </div>
           <div>
-            <h4>Clondalkin, Dublin 22</h4>
+            <h4>Ballsbridge, Dublin 4</h4>
             <ul>
-              <li>Serving Dublin &amp; surrounding areas</li>
+              <li>5 Shrewsbury Park, Ballsbridge, Dublin, D04 P205</li>
+              <li>Serving Ballsbridge, Dublin 4 &amp; surrounding areas</li>
               <li>
                 <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
               </li>
               <li>
-                <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">WhatsApp Julian</a>
+                <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">Chat on WhatsApp</a>
               </li>
-              <li>
-                <a href={FACEBOOK_URL} target="_blank" rel="noreferrer">Follow on Facebook</a>
-              </li>
-              <li>Mon–Fri 8am–6pm · Weekends &amp; bank holidays: 24h emergency call-outs</li>
             </ul>
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 Express Handyman Dublin Handyman Services LLC. All rights reserved.</span>
+          <span>© 2026 M&amp;A Handyman Services Dublin. All rights reserved.</span>
           <span>
             <a href="/contact">Instant Quote</a>
           </span>
@@ -166,18 +164,5 @@ export function CtaBand({ title, sub }: { title: string; sub: string }) {
         <p className="cta-note">No obligation · Quick response · Free quotes</p>
       </div>
     </section>
-  );
-}
-
-export function MobileCtaBar() {
-  return (
-    <div className="mobile-cta" role="navigation" aria-label="Quick contact">
-      <a className="cta-call" href={PHONE_HREF}>
-        Contact Us
-      </a>
-      <a className="cta-wa" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
-        WhatsApp
-      </a>
-    </div>
   );
 }
